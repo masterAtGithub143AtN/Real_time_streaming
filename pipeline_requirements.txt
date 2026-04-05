@@ -1,0 +1,5 @@
+apache-airflow==2.7.0
+kafka-python==2.0.2
+requests==2.31.0
+cassandra-driver==3.28.0
+pyspark==3.4.1
